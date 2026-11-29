@@ -473,7 +473,7 @@ footer{
       development as a self-taught, <strong>AI-native</strong> developer. I find, reproduce and fix bugs in open-source projects such as
       <strong>Kubernetes</strong>, <strong>gVisor</strong>, <strong>Prometheus</strong>, <strong>LXD</strong>,
       <strong>NASA</strong> tools and <strong>data.gouv.fr</strong>, with my code-analysis tool GSR and through code review:
-      fixes merged at Kubernetes, Google, AWS, Apache Arrow, Apache Superset, OpenTelemetry, Pillow, Prometheus, GoReleaser, pydata/xarray, INSEE, Celery, Canonical, Anchore, containerd, Mozilla AI, Home Assistant and NASA (PO.DAAC), approved at NASA (harmony-py), and more under review at Apache Airflow, Tailscale, Trivy and Netflix.
+      fixes merged at Kubernetes, Google, AWS, Apache Arrow, Apache Superset, pgx, OpenTelemetry, Pillow, Prometheus, GoReleaser, pydata/xarray, INSEE, Celery, Canonical, Anchore, containerd, Mozilla AI, Home Assistant and NASA (PO.DAAC), approved at NASA (harmony-py), and more under review at Apache Airflow, Tailscale, Trivy and Netflix.
     </p>
     <div class="hero-actions">
       <a href="#contact" class="btn-main">Get in touch</a>
@@ -786,7 +786,12 @@ footer{
     </div>
     <div class="oss-row">
       <div class="oss-repo">Arrow Go<span class="oss-org">apache</span></div>
-      <div class="oss-what">Checked division of the smallest signed integer by <code>-1</code> returned a wrong value instead of an overflow error.<br><a href="https://github.com/apache/arrow-go/pull/1680" target="_blank" rel="noopener">PR #1680</a></div>
+      <div class="oss-what">Checked division of the smallest signed integer by <code>-1</code> returned a wrong value instead of an overflow error. The Flight SQL <code>database/sql</code> driver could not read any row of a result with unsigned, large or view string/binary columns.<br><a href="https://github.com/apache/arrow-go/pull/1680" target="_blank" rel="noopener">PR #1680</a> · <a href="https://github.com/apache/arrow-go/pull/1687" target="_blank" rel="noopener">PR #1687</a></div>
+      <div class="oss-status"><span class="proj-status s-merged"><span class="s-dot"></span>Merged</span></div>
+    </div>
+    <div class="oss-row">
+      <div class="oss-repo">pgx<span class="oss-org">jackc</span></div>
+      <div class="oss-what">PostgreSQL driver for Go: after an error in a pipeline, later query results got the field names, types and result formats of an earlier request.<br><a href="https://github.com/jackc/pgx/pull/2738" target="_blank" rel="noopener">PR #2738</a></div>
       <div class="oss-status"><span class="proj-status s-merged"><span class="s-dot"></span>Merged</span></div>
     </div>
     <div class="oss-row">

@@ -25,7 +25,8 @@ Functional and robustness bugs found with GSR and through code review, reproduce
 - OpenTelemetry Python contrib: [PR #5186](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5186), merged.
 - Mozilla AI any-llm: [PR #1563](https://github.com/mozilla-ai/any-llm/pull/1563), [PR #1564](https://github.com/mozilla-ai/any-llm/pull/1564), [PR #1565](https://github.com/mozilla-ai/any-llm/pull/1565) and [PR #1674](https://github.com/mozilla-ai/any-llm/pull/1674), merged.
 - Canonical LXD: [PR #19250](https://github.com/canonical/lxd/pull/19250), merged.
-- Apache Arrow (Go): [PR #1680](https://github.com/apache/arrow-go/pull/1680), merged.
+- Apache Arrow (Go): [PR #1680](https://github.com/apache/arrow-go/pull/1680) and [PR #1687](https://github.com/apache/arrow-go/pull/1687), merged.
+- pgx: [PR #2738](https://github.com/jackc/pgx/pull/2738), merged.
 - Apache Superset: [PR #45445](https://github.com/apache/superset/pull/45445), merged.
 - NASA harmony-py: [PR #155](https://github.com/nasa/harmony-py/pull/155), approved by a maintainer.
 - Apache Airflow: [PR #74631](https://github.com/apache/airflow/pull/74631), open.
