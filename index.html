@@ -473,7 +473,7 @@ footer{
       development as a self-taught, <strong>AI-native</strong> developer. I find, reproduce and fix bugs in open-source projects such as
       <strong>Kubernetes</strong>, <strong>gVisor</strong>, <strong>Prometheus</strong>, <strong>LXD</strong>,
       <strong>NASA</strong> tools and <strong>data.gouv.fr</strong>, with my code-analysis tool GSR and through code review:
-      fixes merged at Kubernetes, Google, AWS, Apache Arrow, Apache Superset, pgx, OpenTelemetry, Pillow, Prometheus, GoReleaser, pydata/xarray, INSEE, Celery, Canonical, Anchore, containerd, Mozilla AI, Home Assistant and NASA (PO.DAAC), approved at NASA (harmony-py), and more under review at Apache Airflow, Tailscale, Trivy and Netflix.
+      fixes merged at Kubernetes, Google, AWS, Apache Arrow, Apache Superset, NATS, pgx, OpenTelemetry, Pillow, Prometheus, GoReleaser, pydata/xarray, INSEE, Celery, Canonical, Anchore, containerd, Mozilla AI, Home Assistant and NASA (PO.DAAC), approved at NASA (harmony-py), and more under review at Apache Airflow, Tailscale, Trivy and Netflix.
     </p>
     <div class="hero-actions">
       <a href="#contact" class="btn-main">Get in touch</a>
@@ -792,6 +792,11 @@ footer{
     <div class="oss-row">
       <div class="oss-repo">pgx<span class="oss-org">jackc</span></div>
       <div class="oss-what">PostgreSQL driver for Go: after an error in a pipeline, later query results got the field names, types and result formats of an earlier request.<br><a href="https://github.com/jackc/pgx/pull/2738" target="_blank" rel="noopener">PR #2738</a></div>
+      <div class="oss-status"><span class="proj-status s-merged"><span class="s-dot"></span>Merged</span></div>
+    </div>
+    <div class="oss-row">
+      <div class="oss-repo">nats.go<span class="oss-org">nats-io</span></div>
+      <div class="oss-what">NATS Go client: listing object stores through the legacy API changed options shared by the whole context, so later key-value listings came back empty. <code>ListConsumers</code> left a goroutine blocked forever when the caller stopped reading.<br><a href="https://github.com/nats-io/nats.go/pull/2265" target="_blank" rel="noopener">PR #2265</a> · <a href="https://github.com/nats-io/nats.go/pull/2266" target="_blank" rel="noopener">PR #2266</a></div>
       <div class="oss-status"><span class="proj-status s-merged"><span class="s-dot"></span>Merged</span></div>
     </div>
     <div class="oss-row">
